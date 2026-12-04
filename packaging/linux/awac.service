@@ -1,0 +1,12 @@
+[Unit]
+Description=awac GitHub PR scanner
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+ExecStart=@BIN@ daemon
+Restart=on-failure
+RestartSec=10
+
+[Install]
+WantedBy=default.target

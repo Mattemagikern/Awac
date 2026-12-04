@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=awac widget
+Comment=Quiet GitHub PR desktop widget
+Exec=@BIN@ widget
+Terminal=false
+X-GNOME-Autostart-enabled=false
+NotShowIn=GNOME;
+NoDisplay=true

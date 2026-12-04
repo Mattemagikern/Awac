@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=awac
+Comment=Quiet GitHub PR tray
+Exec=@BIN@ @CMD@
+Terminal=false
+X-GNOME-Autostart-enabled=true
+NoDisplay=true
